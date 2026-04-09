@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon - Login & Signup</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📦</text></svg>">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+        
+        body {
+            background-color: #fff;
+            color: #111;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        /* Header Styles */
+        .header {
+            padding: 20px 0;
+            text-align: center;
+            width: 100%;
+            background-color: black;
+        }
+        
+        .logo-container {
+            display: inline-block;
+        }
+        
+        .logo {
+            background-image: url('images/amazon_logo.png');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            height: 60px;
+            width: 180px;
+            display: inline-block;
+            margin-bottom: 5px;
+            cursor: pointer;
+        }
+        
+        /* Container for forms */
+        .container {
+            max-width: 350px;
+            margin: 20px auto;
+            padding: 20px 26px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #fff;
+            flex-grow: 1;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .page-title {
+            font-size: 28px;
+            font-weight: 400;
+            margin-bottom: 14px;
+        }
+        
+        /* Form Styles */
+        .form-group {
+            margin-bottom: 14px;
+        }
+        
+        .form-label {
+            display: block;
+            font-weight: bold;
+            font-size: 13px;
+            margin-bottom: 2px;
+            padding-left: 2px;
+        }
+        
+        .form-input {
+            width: 100%;
+            height: 31px;
+            padding: 3px 7px;
+            border: 1px solid #a6a6a6;
+            border-radius: 3px;
+            font-size: 13px;
+            outline: none;
+        }
+        
+        .form-input:focus {
+            border-color: #e77600;
+            box-shadow: 0 0 3px 2px rgba(228, 121, 17, 0.5);
+        }
+        
+        .password-info {
+            font-size: 12px;
+            color: #555;
+            margin-top: 2px;
+        }
+        
+        .btn {
+            width: 100%;
+            height: 31px;
+            background: linear-gradient(to bottom, #f7dfa5, #f0c14b);
+            border: 1px solid #a88734;
+            border-radius: 3px;
+            font-size: 13px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        
+        .btn:hover {
+            background: linear-gradient(to bottom, #f5d78e, #eeb933);
+        }
+        
+        .btn-create {
+            background: linear-gradient(to bottom, #f7f8fa, #e7e9ec);
+            border: 1px solid #adb1b8;
+        }
+        
+        .btn-create:hover {
+            background: linear-gradient(to bottom, #e7eaf0, #d9dce1);
+        }
+        
+        /* Divider */
+        .divider {
+            text-align: center;
+            margin: 20px 0;
+            position: relative;
+            font-size: 12px;
+            color: #767676;
+        }
+        
+        .divider:before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            width: 100%;
+            height: 1px;
+            background-color: #e7e7e7;
+        }
+        
+        .divider span {
+            background-color: #fff;
+            padding: 0 10px;
+            position: relative;
+        }
+        
+        /* Footer and Links */
+        .footer-links {
+            font-size: 12px;
+            text-align: center;
+            margin-top: 20px;
+            line-height: 1.5;
+            padding: 20px 0;
+            border-top: 1px solid #e7e7e7;
+        }
+        
+        .footer-links a {
+            color: #0066c0;
+            text-decoration: none;
+        }
+        
+        .footer-links a:hover {
+            text-decoration: underline;
+            color: #c45500;
+        }
+        
+        .notice {
+            font-size: 12px;
+            margin-top: 18px;
+            line-height: 1.5;
+        }
+        
+        .help-link {
+            font-size: 13px;
+            margin-top: 20px;
+        }
+        
+        /* Responsive Styles */
+        @media (max-width: 480px) {
+            .container {
+                border: none;
+                max-width: 100%;
+                box-shadow: none;
+            }
+            
+            .header {
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header with Logo -->
+    <header class="header">
+        <div class="logo-container">
+            <a href="dashboard.html">
+                <div class="logo"></div>
+            </a>
+        </div>
+    </header>
+    
+    <!-- Sign In Page -->
+    <main class="container">
+        <h1 class="page-title">Sign in</h1>
+        
+        <form action="dashboard.html" method="get">
+            <div class="form-group">
+                <label class="form-label" for="signin-email">Email or mobile phone number</label>
+                <input type="text" id="signin-email" class="form-input" name="email" value="esha@gmail.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label class="form-label" for="signin-password">Password</label>
+                <input type="password" id="signin-password" class="form-input" name="password" required>
+                <div class="password-info">Passwords must be at least 6 characters.</div>
+            </div>
+            
+            <button type="submit" class="btn">Sign in</button>
+            
+            <p class="notice">
+                By continuing, you agree to Amazon's <a href="#">Conditions of Use</a> and <a href="#">Privacy Notice</a>.
+            </p>
+            
+            <div class="help-link">
+                <a href="#">Need help?</a>
+            </div>
+        </form>
+        
+        <div class="divider">
+            <span>New to Amazon?</span>
+        </div>
+        
+        <a href="#signup" class="btn btn-create">Create your Amazon account</a>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer-links">
+        <div>
+            <a href="#">Conditions of Use</a>
+            <a href="#">Privacy Notice</a>
+            <a href="#">Help</a>
+        </div>
+        <div style="margin-top: 10px;">
+            © 1996-2024, Amazon.com, Inc. or its affiliates
+        </div>
+    </footer>
+</body>
+</html>

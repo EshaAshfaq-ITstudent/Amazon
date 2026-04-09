@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electronics - Amazon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="navbar">
+            <div class="nav-logo border">
+                <a href="dashboard.html" style="display: block; height: 50px; width: 100px;">
+                    <div class="logo"></div>
+                </a>
+            </div>
+            <div class="nav-address border">
+                <p class="add-fi">Deliver to</p>
+                <div class="nav-add">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p class="add-se">Pakistan</p>
+                </div>
+            </div>
+            <div class="nav-sear">
+                <form action="#" method="get" style="display: flex; width: 100%;">
+                    <select class="sele" name="category" onchange="if(this.value) window.location.href=this.value">
+                        <option value="">All</option>
+                        <option value="electronics.html">Electronics</option>
+                        <option value="beauty.html">Beauty picks</option>
+                        <option value="fashion.html">Fashion</option>
+                        <option value="clothes.html">Clothes</option>
+                        <option value="health.html">Health & Personal Care</option>
+                        <option value="furniture.html">Furniture</option>
+                        <option value="pets.html">Pets</option>
+                        <option value="toys.html">New Arrival in toys</option>
+                    </select>
+                    <input placeholder="Search Amazon" class="inp" name="search" type="text">
+                    <button type="submit" class="search-icon" style="border: none; cursor: pointer;">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </form>
+            </div>
+            <div class="nav-signin border">
+                <a href="login.html" style="color: white; text-decoration: none;">Hello, sign in</a>
+                <p class="nav-sec" style="text-decoration: none;">Account & Lists</p>
+            </div>
+            <div class="nav-return border">
+                <p><span>Returns</span></p>
+                <p class="nav-sec">& Orders</p>
+            </div>
+            <div class="nav-cart border">
+                <a href="cart.html" style="color: white; text-decoration: none; display: flex; align-items: center;">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    Cart
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+        <div class="panel">
+            <div class="panel-all">
+                <i class="fa-solid fa-bars"></i>
+                All
+            </div>
+            <div class="panel-option">
+                <p>Today's Deal</p>
+                <p>Customer Service</p>
+                <p>Registry</p>
+                <p>Gift Card</p>
+                <p>Sell</p>
+            </div>
+            <div class="panel-deal">
+                Shop deals in Electronics
+            </div>
+        </div>
+    </header>
+    
+    <div class="category-header">
+        <div class="breadcrumb">
+            <a href="dashboard.html">Amazon</a> » 
+            <a href="dashboard.html">Categories</a> » 
+            <span>Electronics</span>
+        </div>
+        <h1 class="category-title">Electronics</h1>
+        <p class="results-count">6 results</p>
+    </div>
+    
+    <div class="products-container">
+        <div class="products-grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="images/headset.jpg" alt="Wireless Bluetooth Headphones" class="product-image">
+                <h3 class="product-title">Wireless Bluetooth Headphones - Active Noise Cancelling</h3>
+                <div class="product-rating">
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star-half-alt stars"></i>
+                    <span class="rating-count">8,765</span>
+                </div>
+                <div class="product-price">$149.99</div>
+                <p style="font-size: 14px; color: #555; margin-bottom: 15px;">Premium wireless headphones with active noise cancellation for immersive audio experience.</p>
+                <form action="cart.html" method="get" style="margin-top: 10px;">
+                    <div class="quantity-selector">
+                        <label class="quantity-label">Quantity:</label>
+                        <select class="quantity-input" name="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <input type="hidden" name="product" value="headphones">
+                    <input type="hidden" name="price" value="149.99">
+                    <button type="submit" class="add-to-cart-btn">Add to Cart</button>
+                </form>
+            </div>
+            
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="images/watch.jpg" alt="Smart Watch" class="product-image">
+                <h3 class="product-title">Smart Watch - Fitness Tracker & Heart Rate Monitor</h3>
+                <div class="product-rating">
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star-half-alt stars"></i>
+                    <span class="rating-count">5,432</span>
+                </div>
+                <div class="product-price">$199.99</div>
+                <p style="font-size: 14px; color: #555; margin-bottom: 15px;">Advanced smartwatch with fitness tracking, heart rate monitoring, and smartphone notifications.</p>
+                <form action="cart.html" method="get" style="margin-top: 10px;">
+                    <div class="quantity-selector">
+                        <label class="quantity-label">Quantity:</label>
+                        <select class="quantity-input" name="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <input type="hidden" name="product" value="smartwatch">
+                    <input type="hidden" name="price" value="199.99">
+                    <button type="submit" class="add-to-cart-btn">Add to Cart</button>
+                </form>
+            </div>
+            
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="images/speaker.jpg" alt="Portable Bluetooth Speaker" class="product-image">
+                <h3 class="product-title">Portable Bluetooth Speaker - Waterproof</h3>
+                <div class="product-rating">
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <span class="rating-count">6,543</span>
+                </div>
+                <div class="product-price">$79.99</div>
+                <p style="font-size: 14px; color: #555; margin-bottom: 15px;">Waterproof portable speaker with 360° sound and 12-hour battery life.</p>
+                <form action="cart.html" method="get" style="margin-top: 10px;">
+                    <div class="quantity-selector">
+                        <label class="quantity-label">Quantity:</label>
+                        <select class="quantity-input" name="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <input type="hidden" name="product" value="speaker">
+                    <input type="hidden" name="price" value="79.99">
+                    <button type="submit" class="add-to-cart-btn">Add to Cart</button>
+                </form>
+            </div>
+            
+            <!-- Product 4 -->
+            <div class="product-card">
+                <img src="images/earbuds.jpg" alt="Wireless Earbuds" class="product-image">
+                <h3 class="product-title">Wireless Earbuds - Premium Sound Quality</h3>
+                <div class="product-rating">
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <span class="rating-count">4,321</span>
+                </div>
+                <div class="product-price">$89.99</div>
+                <p style="font-size: 14px; color: #555; margin-bottom: 15px;">True wireless earbuds with premium sound quality and noise isolation.</p>
+                <form action="cart.html" method="get" style="margin-top: 10px;">
+                    <div class="quantity-selector">
+                        <label class="quantity-label">Quantity:</label>
+                        <select class="quantity-input" name="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <input type="hidden" name="product" value="earbuds">
+                    <input type="hidden" name="price" value="89.99">
+                    <button type="submit" class="add-to-cart-btn">Add to Cart</button>
+                </form>
+            </div>
+            
+            <!-- Product 5 -->
+            <div class="product-card">
+                <img src="images/tv.jpg" alt="4K Ultra HD Smart TV" class="product-image">
+                <h3 class="product-title">4K Ultra HD Smart TV - 55 inch</h3>
+                <div class="product-rating">
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star-half-alt stars"></i>
+                    <span class="rating-count">3,210</span>
+                </div>
+                <div class="product-price">$499.99</div>
+                <p style="font-size: 14px; color: #555; margin-bottom: 15px;">4K Ultra HD Smart TV with HDR and built-in streaming apps.</p>
+                <form action="cart.html" method="get" style="margin-top: 10px;">
+                    <div class="quantity-selector">
+                        <label class="quantity-label">Quantity:</label>
+                        <select class="quantity-input" name="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <input type="hidden" name="product" value="smarttv">
+                    <input type="hidden" name="price" value="499.99">
+                    <button type="submit" class="add-to-cart-btn">Add to Cart</button>
+                </form>
+            </div>
+            
+            <!-- Product 6 -->
+            <div class="product-card">
+                <img src="images/laptop.jpg" alt="Gaming Laptop" class="product-image">
+                <h3 class="product-title">Gaming Laptop - RTX 4060, 16GB RAM</h3>
+                <div class="product-rating">
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <i class="fas fa-star stars"></i>
+                    <span class="rating-count">2,109</span>
+                </div>
+                <div class="product-price">$1,299.99</div>
+                <p style="font-size: 14px; color: #555; margin-bottom: 15px;">High-performance gaming laptop with RTX 4060 graphics and 16GB RAM.</p>
+                <form action="cart.html" method="get" style="margin-top: 10px;">
+                    <div class="quantity-selector">
+                        <label class="quantity-label">Quantity:</label>
+                        <select class="quantity-input" name="quantity">
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+                    <input type="hidden" name="product" value="gaminglaptop">
+                    <input type="hidden" name="price" value="1299.99">
+                    <button type="submit" class="add-to-cart-btn">Add to Cart</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="panel-foot">
+            <a href="#" style="color: white; text-decoration: none;">Back to Top</a>
+        </div>
+        <div class="foot-pan">
+            <ul>
+                <p>Get to know us</p>
+                <a href="#">Careers</a>
+                <a href="#">Blogs</a>
+                <a href="#">About Amazon</a>
+                <a href="#">Investor Relation</a>
+                <a href="#">Amazon Devices</a>
+                <a href="#">Amazon Sciences</a>
+            </ul>
+            <ul>
+                <p>Make Money with Us</p>
+                <a href="#">Sell products on Amazon</a>
+                <a href="#">Sell on Amazon Business</a>
+                <a href="#">Sell apps on Amazon</a>
+                <a href="#">Become an Affiliate</a>
+                <a href="#">Advertise Your Products</a>
+                <a href="#">Self-Publish with Us</a>
+            </ul>
+            <ul>
+                <p>Amazon Payment Products</p>
+                <a href="#">Amazon Business Card</a>
+                <a href="#">Shop with Points</a>
+                <a href="#">Reload Your Balance</a>
+                <a href="#">Amazon Currency Converter</a>
+            </ul>
+            <ul>
+                <p>Let Us Help You</p>
+                <a href="#">Amazon and COVID-19</a>
+                <a href="#">Your Account</a>
+                <a href="#">Your Orders</a>
+                <a href="#">Shipping Rates & Policies</a>
+                <a href="#">Returns & Replacements</a>
+                <a href="#">Help</a>
+            </ul>
+        </div>
+        <div class="foot-pane">
+            <a href="dashboard.html">
+                <div class="logo"></div>
+            </a>
+        </div>
+        <div class="fo-pa">
+            <div class="pages">
+                <a href="#">Condition of use</a>
+                <a href="#">Privacy Notice</a>
+                <a href="#">Your Ads privacy Choices</a>
+            </div>
+            <div class="copyr">
+                © 1996-2025, Amazon.com, Inc. or its affiliates
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
